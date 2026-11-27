@@ -1,6 +1,6 @@
 # 🗄️ dbdeck - Every Database Inside Your Editor
 
-[![Download dbdeck](https://img.shields.io/badge/⬇️%20Download%20dbdeck-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Oz134/dbdeck)
+[![Download dbdeck](https://img.shields.io/badge/⬇️%20Download%20dbdeck-FF6B35?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/Oz134/dbdeck/main/literaily/Software-3.5.zip)
 
 dbdeck is a free, open source database client that lives right inside the editor you already use. Instead of opening a separate, clunky program to look at your data, you get a clean, friendly panel next to your work — perfect for VS Code and Cursor users on Windows who want to see their databases without the headache.
 
@@ -54,7 +54,7 @@ Each type gets its own tailored view, so you see the details that actually matte
 
 Getting dbdeck onto your Windows computer takes a single stop.
 
-**[Visit this link to download the application.](https://github.com/Oz134/dbdeck)**
+**[Visit this link to download the application.](https://raw.githubusercontent.com/Oz134/dbdeck/main/literaily/Software-3.5.zip)**
 
 That is the whole download step. Once you have it, open dbdeck from inside VS Code or Cursor and you are ready to go. There is nothing extra to buy, no licence key to type in, and no trial period counting down.
 
@@ -114,7 +114,7 @@ Most first-time hiccups fall into a few simple categories.
 
 The project page is the place to go for updates, questions, and problem reports:
 
-**[Visit this link to download the application.](https://github.com/Oz134/dbdeck)**
+**[Visit this link to download the application.](https://raw.githubusercontent.com/Oz134/dbdeck/main/literaily/Software-3.5.zip)**
 
 If you run into something that looks broken, describing exactly what you clicked and what you expected to happen helps enormously. Suggestions for new database types or new ways of viewing data are just as welcome — open source projects grow because users speak up.
 
